@@ -107,6 +107,7 @@
 - [machine-learning](#machine-learning)
 - [macos](#macos)
 - [markdown](#markdown)
+- [marketing](#marketing)
 - [mcp](#mcp)
 - [mcp-server](#mcp-server)
 - [microservices](#microservices)
@@ -162,6 +163,7 @@
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
+- [static-site-generator](#static-site-generator)
 - [svelte](#svelte)
 - [swift](#swift)
 - [tailwindcss](#tailwindcss)
@@ -745,6 +747,10 @@
 - [0phoff/MDXP](https://github.com/0phoff/MDXP) - Web Slides Made Easy
 - [docsifyjs/docsify](https://github.com/docsifyjs/docsify) - 🃏 A magical documentation site generator.
 
+## marketing 
+
+- [draftdev/startup-marketing-checklist](https://github.com/draftdev/startup-marketing-checklist) - A checklist of tactics for marketing your startup.
+
 ## mcp 
 
 - [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun
@@ -933,7 +939,6 @@
 - [DerTeufel/android_kernel_samsung_smdk4412](https://github.com/DerTeufel/android_kernel_samsung_smdk4412) - Samsung Galaxy S III and Note2
 - [temasek/android_kernel_samsung_smdk4412](https://github.com/temasek/android_kernel_samsung_smdk4412) - Samsung Galaxy S III (GT-I9300)
 - [kripken/box2d.js](https://github.com/kripken/box2d.js) - Port of Box2D to JavaScript using Emscripten
-- [middleman/middleman](https://github.com/middleman/middleman) - Hand-crafted frontend development
 - [raspberrypi/linux](https://github.com/raspberrypi/linux) - Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/
 - [habohitron/habohitron](https://github.com/habohitron/habohitron) - 
 - [rlaager/docsis](https://github.com/rlaager/docsis) - This program encodes a DOCSIS binary configuration file from a human-readable text configuration file.
@@ -1153,6 +1158,11 @@
 ## stable-diffusion 
 
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+
+## static-site-generator 
+
+- [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) - React-based framework with performance, scalability, and security built in.
+- [middleman/middleman](https://github.com/middleman/middleman) - Hand-crafted frontend development
 
 ## svelte 
 
