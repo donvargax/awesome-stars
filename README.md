@@ -55,7 +55,7 @@
 - [temasek/android_kernel_samsung_smdk4412](https://github.com/temasek/android_kernel_samsung_smdk4412) - Samsung Galaxy S III (GT-I9300)
 - [kripken/box2d.js](https://github.com/kripken/box2d.js) - Port of Box2D to JavaScript using Emscripten
 - [raspberrypi/linux](https://github.com/raspberrypi/linux) - Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/
-- [rlaager/docsis](https://github.com/rlaager/docsis) - This program encodes a DOCSIS binary configuration file from a human-readable text configuration file.
+- [AdrianSimionov/docsis](https://github.com/AdrianSimionov/docsis) - This program encodes a DOCSIS binary configuration file from a human-readable text configuration file.
 - [eugenis/jumpnbump-nacl](https://github.com/eugenis/jumpnbump-nacl) - NativeClient port of Jump'n'Bump
 
 ## C# # 
