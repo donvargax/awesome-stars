@@ -941,7 +941,7 @@
 - [kripken/box2d.js](https://github.com/kripken/box2d.js) - Port of Box2D to JavaScript using Emscripten
 - [raspberrypi/linux](https://github.com/raspberrypi/linux) - Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/
 - [habohitron/habohitron](https://github.com/habohitron/habohitron) - 
-- [rlaager/docsis](https://github.com/rlaager/docsis) - This program encodes a DOCSIS binary configuration file from a human-readable text configuration file.
+- [AdrianSimionov/docsis](https://github.com/AdrianSimionov/docsis) - This program encodes a DOCSIS binary configuration file from a human-readable text configuration file.
 - [plessl/wkpdf](https://github.com/plessl/wkpdf) - A command line HTML to PDF converter for Mac OS X
 - [themaninblue/Anatomy-of-a-Mashup--Definitive-Daft-Punk-visualised](https://github.com/themaninblue/Anatomy-of-a-Mashup--Definitive-Daft-Punk-visualised) - A visualisation I created for my Definitive Daft Punk audio mashup
 - [play-co/devkit](https://github.com/play-co/devkit) - HTML 5 game platform for browser and mobile
